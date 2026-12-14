@@ -146,7 +146,7 @@
       "showtimeId": "654927",
       "showtimeIso": "2026-12-13T20:15:00",
       "ticketUrl": "https://www.cinemark.com/TicketSeatMap/?TheaterId=207&ShowtimeId=654927&CinemarkMovieId=104867&Showtime=2026-12-13T20:15:00",
-      "status": "bookable",
+      "status": "soldOut",
       "firstSeen": "2026-11-18T19:00:20.307Z",
       "lastSeen": "2026-12-13T23:52:47.635Z"
     },
@@ -156,29 +156,29 @@
       "showtimeId": "654928",
       "showtimeIso": "2026-12-14T00:20:00",
       "ticketUrl": "https://www.cinemark.com/TicketSeatMap/?TheaterId=207&ShowtimeId=654928&CinemarkMovieId=104867&Showtime=2026-12-14T00:20:00",
-      "status": "bookable",
+      "status": "soldOut",
       "firstSeen": "2026-11-18T19:00:20.307Z",
       "lastSeen": "2026-12-13T23:52:47.635Z"
     },
     "657660": {
-      "date": "2026-12-14",
+      "date": "2027-02-11",
       "time": "10:30am",
       "showtimeId": "657660",
       "showtimeIso": "2026-12-14T10:30:00",
       "ticketUrl": "https://www.cinemark.com/TicketSeatMap/?TheaterId=207&ShowtimeId=657660&CinemarkMovieId=104867&Showtime=2026-12-14T10:30:00",
       "status": "bookable",
       "firstSeen": "2026-12-10T05:42:07.619Z",
-      "lastSeen": "2026-12-13T23:52:47.635Z"
+      "lastSeen": "2026-12-14T12:40:39.675Z"
     },
     "657661": {
-      "date": "2026-12-14",
+      "date": "2027-02-11",
       "time": "2:15pm",
       "showtimeId": "657661",
       "showtimeIso": "2026-12-14T14:15:00",
       "ticketUrl": "https://www.cinemark.com/TicketSeatMap/?TheaterId=207&ShowtimeId=657661&CinemarkMovieId=104867&Showtime=2026-12-14T14:15:00",
       "status": "bookable",
       "firstSeen": "2026-12-10T05:42:07.619Z",
-      "lastSeen": "2026-12-13T23:52:47.635Z"
+      "lastSeen": "2026-12-14T12:40:39.675Z"
     },
     "657662": {
       "date": "2026-12-16",
@@ -188,7 +188,7 @@
       "ticketUrl": "https://www.cinemark.com/TicketSeatMap/?TheaterId=207&ShowtimeId=657662&CinemarkMovieId=104867&Showtime=2026-12-16T10:30:00",
       "status": "bookable",
       "firstSeen": "2026-12-10T05:42:07.619Z",
-      "lastSeen": "2026-12-13T23:52:47.635Z"
+      "lastSeen": "2026-12-14T12:40:39.675Z"
     },
     "657663": {
       "date": "2026-12-16",
@@ -198,7 +198,7 @@
       "ticketUrl": "https://www.cinemark.com/TicketSeatMap/?TheaterId=207&ShowtimeId=657663&CinemarkMovieId=104867&Showtime=2026-12-16T14:15:00",
       "status": "bookable",
       "firstSeen": "2026-12-10T05:42:07.619Z",
-      "lastSeen": "2026-12-13T23:52:47.635Z"
+      "lastSeen": "2026-12-14T12:40:39.675Z"
     },
     "657664": {
       "date": "2026-12-17",
@@ -208,7 +208,7 @@
       "ticketUrl": "https://www.cinemark.com/TicketSeatMap/?TheaterId=207&ShowtimeId=657664&CinemarkMovieId=104867&Showtime=2026-12-17T11:30:00",
       "status": "bookable",
       "firstSeen": "2026-12-10T05:42:07.619Z",
-      "lastSeen": "2026-12-13T23:52:47.635Z"
+      "lastSeen": "2026-12-14T12:40:39.675Z"
     },
     "657665": {
       "date": "2026-12-17",
@@ -218,7 +218,7 @@
       "ticketUrl": "https://www.cinemark.com/TicketSeatMap/?TheaterId=207&ShowtimeId=657665&CinemarkMovieId=104867&Showtime=2026-12-17T07:45:00",
       "status": "bookable",
       "firstSeen": "2026-12-10T05:42:07.619Z",
-      "lastSeen": "2026-12-13T23:52:47.635Z"
+      "lastSeen": "2026-12-14T12:40:39.675Z"
     },
     "657675": {
       "date": "2026-12-15",
@@ -228,7 +228,7 @@
       "ticketUrl": "https://www.cinemark.com/TicketSeatMap/?TheaterId=207&ShowtimeId=657675&CinemarkMovieId=104867&Showtime=2026-12-15T10:20:00",
       "status": "bookable",
       "firstSeen": "2026-12-11T11:04:13.218Z",
-      "lastSeen": "2026-12-13T23:52:47.635Z"
+      "lastSeen": "2026-12-14T12:40:39.675Z"
     },
     "657676": {
       "date": "2026-12-15",
@@ -238,10 +238,10 @@
       "ticketUrl": "https://www.cinemark.com/TicketSeatMap/?TheaterId=207&ShowtimeId=657676&CinemarkMovieId=104867&Showtime=2026-12-15T14:15:00",
       "status": "bookable",
       "firstSeen": "2026-12-11T11:04:13.218Z",
-      "lastSeen": "2026-12-13T23:52:47.635Z"
+      "lastSeen": "2026-12-14T12:40:39.675Z"
     }
   },
-  "latestDate": "2027-02-10",
+  "latestDate": "2027-02-11",
   "seats": {
     "654915": {
       "count": 0,
