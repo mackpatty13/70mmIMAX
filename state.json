@@ -186,7 +186,7 @@
       "showtimeId": "657664",
       "showtimeIso": "2026-12-17T11:30:00",
       "ticketUrl": "https://www.cinemark.com/TicketSeatMap/?TheaterId=207&ShowtimeId=657664&CinemarkMovieId=104867&Showtime=2026-12-17T11:30:00",
-      "status": "bookable",
+      "status": "soldOut",
       "firstSeen": "2026-12-10T05:42:07.619Z",
       "lastSeen": "2026-12-17T15:57:39.552Z"
     },
